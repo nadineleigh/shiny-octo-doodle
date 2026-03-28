@@ -1,0 +1,11 @@
+{
+  "name": "nano-banana-plugin",
+  "version": "1.0.0",
+  "description": "A minimal banana-themed plugin",
+  "main": "index.js",
+  "scripts": {
+    "test": "node test.js"
+  },
+  "keywords": ["plugin", "nano", "banana"],
+  "license": "MIT"
+}
